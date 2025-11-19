@@ -1,0 +1,45 @@
+[
+{
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem da web.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+
+{
+    "nome": "Python",
+    "descricao": "O Python é a linguagem da ciência de dados.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/"
+},
+{
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos, de propósito geral e de alto nível.",
+    "ano": 1995,
+    "link": "https://dev.java/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# é uma linguagem de programação moderna, orientada a objetos e segura para tipos.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script de uso geral, especialmente adequada para o desenvolvimento web.",
+    "ano": 1995,
+    "link": "https://www.php.net/manual/en/"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "TypeScript é uma linguagem de programação fortemente tipada que se baseia em JavaScript.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+  },
+  {
+    "nome": "Ruby",
+    "descricao": "Uma linguagem de programação dinâmica e de código aberto com foco na simplicidade e produtividade.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/en/documentation/"
+  }
+]
