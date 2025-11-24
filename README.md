@@ -6,6 +6,9 @@ Uma aplicação web interativa para consultar informações sobre linguagens de 
 
 Este projeto foi desenvolvido durante a Imersão Dev da Google e Alura. A aplicação permite buscar e visualizar informações sobre diversas tecnologias de programação, incluindo descrição, ano de criação e links para documentação oficial.
 
+**The site is live at**
+- https://rodrigomvs123.github.io/RodrigoMvs123-Imersao-Dev-Google-Alura/
+
 ## Tecnologias Utilizadas
 
 - HTML5
